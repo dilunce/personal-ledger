@@ -53,8 +53,8 @@ build.cmd clean package
 build.cmd spring-boot:run
 ```
 
-- 健康检查：<http://localhost:8080/api/health>
-- 接口文档：<http://localhost:8080/doc.html>
+- 健康检查：<http://localhost:8081/api/health>
+- 接口文档：<http://localhost:8081/doc.html>
 
 ## 6. 环境变量
 
